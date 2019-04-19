@@ -3,6 +3,7 @@ step.1<br>
 <br>
 <br>
 step.2<br>
+config/database.ymlの編集<br>
 ```
 default: &default
 adapter: mysql2
